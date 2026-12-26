@@ -426,6 +426,16 @@ ul#nav li.current a { color: #F06000; }
 
 /* Portfolio Content */
 #portfolio-wrapper .columns { margin-bottom: 36px; }
+.portfolio-item .item-wrap img { display: block; margin: 0 auto; }
+@media only screen and (min-width: 768px) {
+   #portfolio-wrapper {
+      display: -webkit-flex;
+      display: flex;
+      -webkit-justify-content: center;
+      justify-content: center;
+   }
+   .portfolio-item .item-wrap img { width: 100%; }
+}
 .portfolio-item .item-wrap {
    background: #fff;
    overflow: hidden;
